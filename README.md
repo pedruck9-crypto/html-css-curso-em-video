@@ -23,6 +23,7 @@ Praticar os fundamentos da web, registrar minha evolução e desenvolver autonom
 | Desafio | Conceitos praticados | Solução |
 | --- | --- | --- |
 | 001 — Mensagens | Estrutura HTML, títulos, parágrafos e quebras de linha | [index.html](modulo-01/desafios/d001-mensagens/index.html) |
+| 002 — Imagens | Inserção de imagens, caminhos relativos, favicon e formato WebP | [index.html](modulo-01/desafios/d002-imagens/index.html) · [Registro e créditos](modulo-01/desafios/d002-imagens/README.md) |
 
 O desafio 001 registra a terceira tentativa de implementação, após revisões de sintaxe, sequência de mensagens e ortografia. Ainda há pequenos ajustes visuais possíveis.
 
@@ -34,8 +35,13 @@ html-css-curso-em-video/
 └── modulo-01/
     ├── exercicios/
     └── desafios/
-        └── d001-mensagens/
-            └── index.html
+        ├── d001-mensagens/
+        │   └── index.html
+        └── d002-imagens/
+            ├── index.html
+            ├── README.md
+            ├── favicon.webp
+            └── games.webp
 ```
 
 Os módulos 02 a 05 serão adicionados conforme o avanço dos estudos. Cada módulo terá pastas para exercícios e desafios.
@@ -51,3 +57,5 @@ Baixe ou clone o repositório e abra o arquivo `index.html` do desafio desejado 
 ## Autor e créditos
 
 Soluções desenvolvidas por Pedro Lucas, estudante de Sistemas de Informação. Os enunciados e propostas de exercícios pertencem ao Curso em Vídeo, ministrado pelo professor Gustavo Guanabara. Este repositório é pessoal e não é um material oficial do curso.
+
+Imagens de terceiros mantêm suas próprias condições de uso. Confira os créditos no README de cada desafio; a publicação tem finalidade educacional e não comercial.
